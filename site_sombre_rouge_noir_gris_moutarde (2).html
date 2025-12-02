@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DISTOfitness — Rouge · Noir · Gris · Moutarde</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0b0b0c;
+      --panel: #0f1112;
+      --accent-red: #e03b3b;
+      --black: #000000;
+      --gray: #9aa0a6;
+      --mustard: #c9a83a;
+      --glass: rgba(255,255,255,0.03);
+      --radius: 12px;
+      --max-w: 1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:linear-gradient(180deg,var(--bg) 0%, #070708 100%);
+      color:#eaeef0;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 20px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .wrap{width:100%;max-width:var(--max-w)}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));backdrop-filter:blur(6px);}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent-red),var(--mustard));display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--black)}
+    nav a{color:var(--gray);text-decoration:none;margin-left:14px;font-weight:600}
+    nav a.primary{color:var(--accent-red)}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:22px}
+    .card{background:var(--panel);padding:28px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,0.6)}
+
+    .hero-left h1{font-size:34px;margin:0 0 10px;color:#fff}
+    .hero-left p{color:var(--gray);margin:0 0 20px}
+    .cta-row{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,var(--accent-red),#c73131);color:#fff}
+    .btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--gray)}
+
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{background:var(--glass);padding:10px 14px;border-radius:10px;color:var(--gray)}
+
+    .hero-right{display:flex;flex-direction:column;gap:12px}
+    .preview{flex:1;border-radius:12px;overflow:hidden;background:linear-gradient(180deg,#0a0a0b,#121314);padding:14px}
+    .preview .row{display:flex;gap:10px}
+    .tile{flex:1;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:10px;border-radius:10px}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .feature{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px}
+    .feature h3{margin:0 0 8px}
+    .feature p{margin:0;color:var(--gray)}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .thumb{height:120px;border-radius:10px;background:linear-gradient(135deg,var(--accent-red),#3a0f0f);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    footer{margin-top:22px;padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.01),rgba(255,255,255,0.02));display:flex;justify-content:space-between;align-items:center}
+
+    .contact-form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:8px;color:#fff}
+    textarea{min-height:100px}
+
+    @media (max-width:940px){.hero{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}nav a{margin-left:10px}}
+    @media (max-width:560px){body{padding:18px}.features{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start}}
+
+    .accent-mustard{color:var(--mustard);font-weight:700}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(201,168,58,0.12);color:var(--mustard);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">D</div>
+        <div>
+          <div style="font-weight:800">DISTOfitness</div>
+          <div style="font-size:12px;color:var(--gray)">Palette : Rouge · Noir · Gris · Moutarde</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Accueil</a>
+        <a href="#features">Fonctionnalités</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#contact" class="primary">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card hero-left">
+        <h1>Bienvenue sur DISTOfitness</h1>
+        <p>Découvrez nos programmes fitness et conseils santé adaptés pour tous.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary">Commencer</button>
+          <button class="btn btn-outline">Nos offres</button>
+        </div>
+
+        <div class="stats">
+          <div class="stat">💪 Performant</div>
+          <div class="stat">🔥 Motivation</div>
+          <div class="stat">⚡ Simple & rapide</div>
+        </div>
+
+        <div class="features" id="features" style="margin-top:18px">
+          <div class="feature">
+            <h3>Entraînements variés</h3>
+            <p>Cardio, musculation et stretching pour tous niveaux.</p>
+          </div>
+          <div class="feature">
+            <h3>Plan nutrition</h3>
+            <p>Conseils alimentaires pour atteindre vos objectifs rapidement.</p>
+          </div>
+          <div class="feature">
+            <h3>Suivi personnalisé</h3>
+            <p>Programmes adaptés selon vos besoins et votre progression.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card hero-right">
+        <div class="preview">
+          <div class="row" style="margin-bottom:10px">
+            <div class="tile">Menu</div>
+            <div class="tile">Hero</div>
+          </div>
+          <div class="row">
+            <div class="tile">Cartes</div>
+            <div class="tile">Image</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:10px;margin-top:12px">
+          <div style="flex:1;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:10px">
+            <div style="font-size:12px;color:var(--gray)">Statut</div>
+            <div style="font-weight:800;font-size:20px">En ligne</div>
+          </div>
+          <div style="width:120px;background:linear-gradient(90deg,var(--mustard),#b88a2e);padding:12px;border-radius:10px;color:var(--black);display:flex;align-items:center;justify-content:center;font-weight:800">Nouveauté</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h2 style="margin:0 0 12px">Galerie</h2>
+      <div class="gallery" id="gallery">
+        <div class="thumb">Programme A</div>
+        <div class="thumb">Programme B</div>
+        <div class="thumb">Programme C</div>
+      </div>
+
+      <div style="margin-top:18px">
+        <h2 style="margin:0 0 12px">Contact</h2>
+        <form id="contact" class="contact-form">
+          <input type="text" placeholder="Votre nom" />
+          <input type="email" placeholder="Email" />
+          <textarea placeholder="Message"></textarea>
+          <div style="display:flex;gap:10px">
+            <button class="btn btn-primary" type="button">Envoyer</button>
+            <button class="btn btn-outline" type="button">Réinitialiser</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span class="accent-mustard">DISTOfitness</span> — Tous droits réservés</div>
+      <div style="color:var(--gray);font-size:13px">Made with ❤️ and fitness mindset</div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function(){
+      document.querySelectorAll('.btn-outline').forEach(b=>b.addEventListener('click', ()=>{
+        alert('Action placeholder — personnalisez le code');
+      }));
+    })();
+  </script>
+</body>
+</html>
